@@ -1,0 +1,25 @@
+body {
+	background: #22223a;
+	display: flex;
+	justify-content: center;
+	padding-top: 20px;
+}
+canvas {
+	border: 3px solid #ffd54a;
+	border-radius: 12px;
+}
+
+html, body {
+	margin: 0;
+	height: 100%;
+	background: #22223a;
+	overflow: hidden;
+}
+
+canvas {
+	display: block;
+	margin: auto;
+	width: min(100vw, 66.7vh);
+	height: min(100vh, 150vw);
+	touch-action: none;
+}
